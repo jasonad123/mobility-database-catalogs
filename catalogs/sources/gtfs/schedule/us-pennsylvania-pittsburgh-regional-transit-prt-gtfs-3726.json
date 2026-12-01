@@ -18,11 +18,5 @@
         "direct_download": "https://rideprt.org/developerresources/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-pennsylvania-pittsburgh-regional-transit-prt-gtfs-3726.zip?alt=media",
         "license": "https://rideprt.org/policies/developer-license-agreement/"
-    },
-    "redirect": [
-        {
-            "id": "409",
-            "comment": "new producer URL and name"
-        }
-    ]
+    }
 }
