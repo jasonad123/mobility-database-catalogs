@@ -2,10 +2,11 @@
     "mdb_source_id": 3726,
     "data_type": "gtfs",
     "provider": "Pittsburgh Regional Transit (PRT)",
-    "status": "active",
+    "is_official": "True",
     "location": {
         "country_code": "US",
         "subdivision_name": "Pennsylvania",
+        "municipality": "Pittsburgh",
         "bounding_box": {
             "minimum_latitude": 40.273078,
             "maximum_latitude": 40.667597,
