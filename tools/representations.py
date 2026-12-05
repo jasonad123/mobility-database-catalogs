@@ -916,7 +916,7 @@ class GtfsRealtimeSource(Source):
         static_sources = []
         if static_reference is not None:
             static_sources = [
-                cls.static_catalog.get_source(str(source_id))
+                cls.static_catalog.get_source(int(source_id))
                 for source_id in static_reference
             ]
         return static_sources

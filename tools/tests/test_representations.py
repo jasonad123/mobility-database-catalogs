@@ -1,5 +1,5 @@
 from unittest import TestCase
-from unittest.mock import patch, MagicMock
+from unittest.mock import patch, MagicMock, call
 from copy import deepcopy
 from tools.representations import (
     Catalog,
@@ -690,7 +690,7 @@ class TestGtfsRealtimeSource(TestCase):
         self.test_provider = "some_provider_with_accents_éàç"
         self.test_name = "some_name"
         self.test_filename = "some_filename"
-        self.test_static_reference = ["some_source_id", "another_source_id"]
+        self.test_static_reference = ["1", "2"]
         self.test_note = "some_note"
         self.test_direct_download_url = "some_direct_download_url"
         self.test_authentication_type = "some_authentication_type"
@@ -983,6 +983,7 @@ class TestGtfsRealtimeSource(TestCase):
         ]
         under_test = GtfsRealtimeSource.get_static_sources(self.test_static_reference)
         self.assertEqual(under_test, [test_static_source, test_another_static_source])
+        mock_static_catalog.get_source.assert_has_calls([call(1), call(2)])
 
         test_empty_static_reference = None
         under_test = GtfsRealtimeSource.get_static_sources(test_empty_static_reference)
